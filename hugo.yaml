@@ -1,0 +1,22 @@
+# The workflow in .github/workflows/pages.yml sets baseURL to your GitHub Pages address.
+baseURL: https://example.org/
+locale: en
+title: My Blog
+
+module:
+  imports:
+    - path: github.com/NormandErwan/Blogpaper/v2
+
+markup:
+  highlight:
+    noClasses: false # The theme's code colours, which follow the light or dark mode
+
+params:
+  description: A blog built with the Blogpaper theme
+  author:
+    name: Your Name
+
+menus:
+  main:
+    - name: Archives
+      url: /archives
