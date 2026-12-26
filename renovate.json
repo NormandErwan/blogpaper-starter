@@ -10,6 +10,16 @@
   ],
   "packageRules": [
     {
+      "description": "Update the theme: a Hugo module import is an indirect dependency in go.mod, which Renovate skips by default.",
+      "matchManagers": [
+        "gomod"
+      ],
+      "matchDepTypes": [
+        "indirect"
+      ],
+      "enabled": true
+    },
+    {
       "description": "Merge minor and patch updates once the build passes; majors wait for a human.",
       "matchUpdateTypes": [
         "minor",
